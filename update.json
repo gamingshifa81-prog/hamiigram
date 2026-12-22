@@ -1,10 +1,9 @@
 {
-  "latest_version": 1,
-  "force_update": false,
-  "update_title": "⚡ HamiiGram v2.0 Available!",
+  "latest_version": 4,
+  "force_update": true,
+  "update_title": "\u26a1 HamiiGram v2.0 Available!",
   "changelog": "- New Cyber UI\n- Faster Reels Download\n- Bug Fixes",
   "telegram_url": "https://t.me/HamiiTech",
-  "notice": "Welcome to HamiiGram v1.0!",
   "maintenance": false,
   "maintenance_msg": "Server update chal raha hai."
 }
