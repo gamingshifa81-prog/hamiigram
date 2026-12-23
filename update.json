@@ -1,13 +1,7 @@
 {
-  "latest_version": 55,
-  "force_update": false,
-  "update_title": "HamiiGram v5.5 Fix Available!",
-  "changelog": "- Black & Cyan UI (Pro Lab & Data Vault)\n- DM Inline AI Pill & Fast Rebrand\n- Profile H Pill Moved + A-Z Copy (Numeric ID)\n- Report Menu & App Icon Fixes",
-  "telegram_url": "https://t.me/HamiiTech",
-  "maintenance": false,
-  "maintenance_msg": "Server update chal raha hai.",
-  "version_name": "v5.5",
-  "download_url": "https://github.com/gamingshifa81-prog/hamiigram/releases/download/v5.5/HamiiGram_v5.5_PROFILE_FIX.apk",
-  "release_date": "23 Dec 2026",
-  "file_size": "149.1 MB"
+  "latest": 59,
+  "version_name": "5.9",
+  "force": true,
+  "url": "https://t.me/HamiiTech",
+  "changelog": "HamiiGram v5.9 live! Post arrow download, smooth scrolling & clean UI."
 }
